@@ -3,6 +3,7 @@ import { GoogleGenAI, Type } from "@google/genai";
 import type { AnalysisResult } from '../types';
 
 if (!process.env.GEMINI_API_KEY) {
+  console.error("GEMINI_API_KEY environment variable not set. Please check your .env.local file.");
   throw new Error("GEMINI_API_KEY environment variable not set");
 }
 
